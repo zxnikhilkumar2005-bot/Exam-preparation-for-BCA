@@ -1,0 +1,152 @@
+No. of Printed Pages : 4
+
+BCS-042
+
+BACHELOR OF COMPUTER APPLICATIONS (BCA) (Revised)
+Term-End Examination December, 2021
+BCS-042 : INTRODUCTION TO ALGORITHM DESIGN
+
+Time : 2 Hours
+
+Maximum Marks : 50
+
+Note : (i) Question No. 1 is compulsory which carries 20 marks.
+
+(ii) Answer any three questions from the rest.
+
+1. (a) State True or False :
+
+O (n log2 n) is better than O (n2 ) but not
+
+as food as O (n).
+
+2
+
+(b) Write the names of the following symbols : 2
+
+, , 
+
+P. T. O.
+
+[2]
+
+BCS-042
+
+(c) Define O (big Oh) notation. By using the basic definition O (big Oh), show that : 4 6x2  6x  1  O (x2)
+
+(d) Create an adjacency matrix for the
+
+following graph :
+
+3
+
+(e) Multiply 10056 × 2037 using divide and
+
+conquer technique. Apply Karatsuba's
+
+method.
+
+4
+
+(f) Briefly explain any two different
+
+approaches to solve the recurrence
+
+relation.
+
+5
+
+2. (a) Arrange the following growth rate in
+
+increasing order :
+
+2
+
+O (2n ), O (n3 ), n!, n
+
+[3]
+
+BCS-042
+
+(b) (i)
+
+Traverse the following graph using
+
+BFS. The starting node is A :
+
+4
+
+(ii) Perform the complexity analysis of the
+
+above algorithm.
+
+4
+
+3. (a) Explain the basic concept of quick sort
+
+algorithm and apply it to sort the following
+
+list of numbers :
+
+7
+
+15 10 5 4 25 35 7 8
+
+Show all the intermediate steps.
+
+(b) Define the term backtracking and enlist
+
+any two problems that can be solved by
+
+backtracking.
+
+3
+
+P. T. O.
+
+[4]
+
+BCS-042
+
+4. (a) Write a recurrence relation for the following recursive factorial function : 3
+
+int fact (int n)
+
+{
+
+if (n = = 1)
+
+return 1
+
+else
+
+return n * fact (n - 1)
+
+}
+
+(b) State Horner's evaluation and evaluating the expression :
+
+rule for apply the following
+
+polynomial rule for
+polynomial 7
+
+p (x)  6x7  7x6  5x5  3x3  6x2
+
++ 8x + 7
+
+Show stepwise iteration.
+
+5. (a) How many comparisons are needed for
+
+binary search algorithm in a set of 64
+
+elements ?
+
+3
+
+(b) Write Prim's algorithm to solve minimum cost spanning tree problem and explain. 7
+
+BCS-042
+
+
