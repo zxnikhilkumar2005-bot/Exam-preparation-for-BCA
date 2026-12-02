@@ -21,11 +21,11 @@ This repository is a curated, study-resource collection for IGNOU (Indira Gandhi
 
 The following features are implemented in this repository:
 
-- **Centralized previous-year question papers** for four courses (BCOC-131, BCS-040, MCS-206, MSEI-023)
+- **Centralized previous-year question papers** for five courses (BCOC-131, BCS-040, BCS-042, MCS-206, MSEI-023)
 - **Course textbook blocks and unit-level study notes** organized per subject
 - **Subject-specific analysis reports** covering exam patterns, topic frequency, syllabus mapping, and revision priorities
 - **Extracted plain text** for faster searching in the BCS-040 and MCS-206 collections
-- **Plain-text textbook extracts** for MSEI-023
+- **Plain-text textbook extracts** for MCS-206 and BCS-042
 - **Supporting indexes and important-question lists** in each subject's `Study_Notes/` directory
 - **Git LFS configuration** for efficient storage and transfer of large PDF files
 - **Standard-library Python analysis script** (`MSEI-023/analyze_questions.py`) for question-frequency analysis with no third-party dependencies
@@ -60,6 +60,11 @@ This repository does not use a web framework, database, JavaScript package, buil
 │   ├── *.txt                    # Extracted question-paper text
 │   ├── Study_Notes/             # Unit notes, index, and important questions
 │   └── BCS-040_Complete_PYQ_Analysis.md
+├── BCS-042/
+│   ├── *.pdf                    # Question papers and textbook blocks
+│   ├── text_files/              # Extracted question-paper and block text
+│   ├── Study_Notes/             # Unit 1-5 notes, index, and important questions
+│   └── BCS-042_Complete_PYQ_Analysis.md
 ├── MCS-206/
 │   ├── *.pdf                    # Question papers and the Java exam guide
 │   ├── booke/                   # Four textbook block PDFs
@@ -81,7 +86,8 @@ This repository does not use a web framework, database, JavaScript package, buil
 
 - `booke/`, `books/`, and `work/` reflect existing course folder naming conventions and are intentionally retained
 - The `work/` directory is Git-ignored (via `.gitignore`), though tracked MCS-206 extracts also exist in the repository
-- Each subject's `Study_Notes/` directory contains `Notes_Index.md`, `Important_Questions.md`, and unit notes (Unit 1 through Unit 21 for BCOC-131, etc.)
+- BCS-042 is the most recently added course with `Study_Notes/` (Units 1-5), `text_files/`, and analysis documents
+- Each subject's `Study_Notes/` directory contains `Notes_Index.md`, `Important_Questions.md`, and unit notes
 - PDF files are tracked via Git LFS; the `.gitattributes` file configures LFS for `*.pdf` patterns
 
 ---
@@ -139,6 +145,7 @@ Open a course directory and start with its analysis report, then use the linked 
 ```bash
 python -c "from pathlib import Path; print(Path('BCOC-131/PYQ_ANALYSIS_BCOC131.md').read_text(encoding='utf-8'))"
 python -c "from pathlib import Path; print(Path('BCS-040/BCS-040_Complete_PYQ_Analysis.md').read_text(encoding='utf-8'))"
+python -c "from pathlib import Path; print(Path('BCS-042/BCS-042_Complete_PYQ_Analysis.md').read_text(encoding='utf-8'))"
 python -c "from pathlib import Path; print(Path('MCS-206/MCS-206_Complete_PYQ_Analysis.md').read_text(encoding='utf-8'))"
 python -c "from pathlib import Path; print(Path('MSEI-023/PYQ_ANALYSIS_REPORT.md').read_text(encoding='utf-8'))"
 ```
