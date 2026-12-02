@@ -1,53 +1,40 @@
 # IGNOU Exam Preparation for BCA and Related Programmes
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-Exam--preparation--for--BCA-181717?logo=github)](https://github.com/zxnikhilkumar2005-bot/Exam-preparation-for-BCA)
+[![GitHub repository](https://img.shields.io/badge/GitHub-Exam-preparation-for-BCA-181717?logo=github)](https://github.com/zxnikhilkumar2005-bot/Exam-preparation-for-BCA)
 [![Git LFS](https://img.shields.io/badge/Git%20LFS-PDF%20files-2f80ed?logo=git)](https://git-lfs.com/)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Markdown](https://img.shields.io/badge/Docs-Markdown-000000?logo=markdown&logoColor=white)](https://www.markdownguide.org/)
 
-A curated, repository-based study resource for IGNOU students preparing for term-end examinations. It brings previous-year question papers, course blocks, unit notes, extracted text, and subject-specific question-pattern analyses into one place.
+---
 
-The project addresses a practical study problem: relevant examination material is often spread across separate files and difficult to search or prioritize. The repository makes the material easier to browse, search, and use for revision. It is a static collection of documents; it does not provide a web application or an online examination service.
+## Project Overview
 
-## Table of Contents
+This repository is a curated, study-resource collection for IGNOU (Indira Gandhi National Open University) BCA and related programme students preparing for term-end examinations. It centralizes previous-year question papers, course textbook blocks, unit-level study notes, extracted text, and subject-specific question-pattern analyses into a single, searchable location.
 
-- [Subjects and Resources](#subjects-and-resources)
-- [Features](#features)
-- [Technology and File Formats](#technology-and-file-formats)
-- [Repository Structure](#repository-structure)
-- [Installation and Setup](#installation-and-setup)
-- [Usage](#usage)
-- [Screenshots and Demo](#screenshots-and-demo)
-- [Contributing](#contributing)
-- [License and Copyright](#license-and-copyright)
-- [Disclaimer](#disclaimer)
+**The problem it solves:** Relevant examination material is often spread across separate files and directories, making it difficult to search, prioritize, or browse. This repository consolidates all subject resources so students can efficiently find, review, and revise exam content.
 
-## Subjects and Resources
+**Key purpose:** To provide a static, locally-hosted collection of IGNOU examination materials that can be searched, prioritized, and used for revision without requiring a web application or online service.
 
-| Course | Subject | Available resources |
-|---|---|---|
-| [BCOC-131](BCOC-131/) | Financial Accounting | 10 question-paper PDFs, 6 textbook blocks, 21 unit notes, important-questions/index files, and a complete PYQ analysis |
-| [BCS-040](BCS-040/) | Statistical Techniques | 10 question-paper PDFs, 14 unit PDFs, 14 unit notes, extracted `.txt` files for 9 papers, and a complete PYQ analysis |
-| [MCS-206](MCS-206/) | Object Oriented Programming using Java | 10 question-paper PDFs, 4 textbook blocks, 16 unit notes, extracted block/paper text, an analysis report, and a Java exam-guide PDF |
-| [MSEI-023](MSEI-023/) | Cyber Security | 10 question-paper PDFs, 4 textbook blocks, block text, 4 unit notes, a complete PYQ analysis, and a Python analysis script |
-
-The analysis reports describe the paper sets and patterns available in the repository. For example, the BCS-040 report notes that the June 2023 paper is present but could not be extracted for its text-based analysis.
+---
 
 ## Features
 
-- Centralized previous-year question papers for four courses.
-- Course textbook blocks and unit-level study notes.
-- Subject-specific analysis reports covering exam patterns, topic frequency, syllabus mapping, and revision priorities.
-- Extracted plain text for faster searching in the BCS-040 and MCS-206 collections.
-- Plain-text textbook extracts for MSEI-023.
-- A standard-library Python script for the embedded MSEI-023 question dataset:
-  `MSEI-023/analyze_questions.py`.
-- Supporting indexes and important-question lists in each subject's `Study_Notes/` directory.
-- Git LFS configuration for PDF files so large documents are stored efficiently.
+The following features are implemented in this repository:
+
+- **Centralized previous-year question papers** for four courses (BCOC-131, BCS-040, MCS-206, MSEI-023)
+- **Course textbook blocks and unit-level study notes** organized per subject
+- **Subject-specific analysis reports** covering exam patterns, topic frequency, syllabus mapping, and revision priorities
+- **Extracted plain text** for faster searching in the BCS-040 and MCS-206 collections
+- **Plain-text textbook extracts** for MSEI-023
+- **Supporting indexes and important-question lists** in each subject's `Study_Notes/` directory
+- **Git LFS configuration** for efficient storage and transfer of large PDF files
+- **Standard-library Python analysis script** (`MSEI-023/analyze_questions.py`) for question-frequency analysis with no third-party dependencies
+
+---
 
 ## Technology and File Formats
 
-This repository does not use a web framework, database, JavaScript package, build system, or runtime service.
+This repository does not use a web framework, database, JavaScript package, build system, or runtime service. All materials are static documents.
 
 | Area | Used technology |
 |---|---|
@@ -57,6 +44,8 @@ This repository does not use a web framework, database, JavaScript package, buil
 | Documentation | GitHub-flavored Markdown |
 | Study materials | PDF |
 | Searchable extracts | Plain text (`.txt`) |
+
+---
 
 ## Repository Structure
 
@@ -88,18 +77,24 @@ This repository does not use a web framework, database, JavaScript package, buil
 └── README.md
 ```
 
-The directory names `booke/`, `BOOKS/`, and `books/` reflect the existing course folders and are intentionally retained. The `work/` directory is ignored by Git, although the current repository also contains tracked MCS-206 extracts there.
+**Directory notes:**
+
+- `booke/`, `books/`, and `work/` reflect existing course folder naming conventions and are intentionally retained
+- The `work/` directory is Git-ignored (via `.gitignore`), though tracked MCS-206 extracts also exist in the repository
+- Each subject's `Study_Notes/` directory contains `Notes_Index.md`, `Important_Questions.md`, and unit notes (Unit 1 through Unit 21 for BCOC-131, etc.)
+- PDF files are tracked via Git LFS; the `.gitattributes` file configures LFS for `*.pdf` patterns
+
+---
 
 ## Installation and Setup
 
 ### Prerequisites
 
-- Git
-- Git LFS for downloading the PDF files
-- Python 3 for the optional MSEI-023 analysis script
-- A PDF reader and a Markdown viewer
-
-No `package.json`, `requirements.txt`, `pyproject.toml`, `.env.example`, or environment variables are used by this project.
+- **Git** — version control
+- **Git LFS** — required for downloading the PDF files (large documents)
+- **Python 3** — optional, needed only for the MSEI-023 analysis script
+- **PDF reader** — for viewing PDF question papers and textbook blocks
+- **Markdown viewer** — for reading the rendered README and analysis documents
 
 ### Clone the repository
 
@@ -110,7 +105,7 @@ cd Exam-preparation-for-BCA
 git lfs pull
 ```
 
-If Git LFS is already configured globally, the `git lfs install` command can be skipped. The `git lfs pull` command ensures that PDF pointers are replaced with the document contents.
+If Git LFS is already configured globally, the `git lfs install` command can be skipped. The `git lfs pull` command ensures that PDF pointers are replaced with the actual document contents.
 
 ### Verify the local checkout
 
@@ -124,6 +119,8 @@ On Windows PowerShell, an example PDF check is:
 ```powershell
 Get-ChildItem -Recurse -Filter *.pdf | Measure-Object
 ```
+
+---
 
 ## Usage
 
@@ -158,19 +155,21 @@ It prints topic frequencies, the papers associated with each topic, marks catego
 
 ### Search extracted text
 
-PowerShell:
+**PowerShell:**
 
 ```powershell
 Select-String -Path "MCS-206\work\*.txt" -Pattern "multithreading"
 Select-String -Path "BCS-040\*.txt" -Pattern "anova"
 ```
 
-macOS/Linux:
+**macOS/Linux:**
 
 ```bash
 grep -ri "multithreading" MCS-206/work/
 grep -ri "anova" BCS-040/*.txt
 ```
+
+---
 
 ## Screenshots and Demo
 
@@ -178,11 +177,13 @@ This repository currently has no screenshot assets and no deployed application. 
 
 > **Screenshot placeholder:** Add screenshots of an analysis report and the Python script output here if visual documentation is added later.
 
-**Repository:** [github.com/zxnikhilkumar2005-bot/Exam-preparation-for-BCA](https://github.com/zxnikhilkumar2005-bot/Exam-preparation-for-BCA)
+**Live repository:** [github.com/zxnikhilkumar2005-bot/Exam-preparation-for-BCA](https://github.com/zxnikhilkumar2005-bot/Exam-preparation-for-BCA)
+
+---
 
 ## Contributing
 
-Contributions that improve the study material are welcome:
+Contributions that improve the study material are welcome. Please follow these guidelines:
 
 1. Fork the repository.
 2. Create a focused branch, for example:
@@ -199,11 +200,15 @@ Contributions that improve the study material are welcome:
 
 Please do not commit secrets, personal information, or unrelated generated files. When adding copyrighted course material, confirm that redistribution is appropriate and clearly identify its source.
 
+---
+
 ## License and Copyright
 
 No `LICENSE` file is present in this repository, so no repository-wide open-source license is stated here.
 
-Question papers and textbook materials may be copyrighted by their respective publishers or IGNOU. Use them for lawful personal study and respect applicable copyright and redistribution requirements. The absence of a license means that reuse of repository contents should not be assumed to be permitted.
+**Question papers and textbook materials** may be copyrighted by their respective publishers or IGNOU. Use them for lawful personal study and respect applicable copyright and redistribution requirements. The absence of a license means that reuse of repository contents should not be assumed to be permitted.
+
+---
 
 ## Disclaimer
 
